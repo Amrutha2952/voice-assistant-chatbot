@@ -1,0 +1,4 @@
+SpeechRecognition>=3.8.1
+pyttsx3>=2.90
+wikipedia-api>=0.5.4
+pyaudio>=0.2.11   # Windows: install via wheel if pip fails; Linux: sudo apt-get install portaudio19-dev python3-pyaudio
